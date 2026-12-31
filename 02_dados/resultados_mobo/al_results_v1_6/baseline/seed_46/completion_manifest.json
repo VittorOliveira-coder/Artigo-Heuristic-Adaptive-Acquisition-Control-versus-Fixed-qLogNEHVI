@@ -1,0 +1,19 @@
+{
+  "strategy": "baseline",
+  "seed": 46,
+  "n_iterations": 20,
+  "batch_size": 1,
+  "n_new_evaluations": 20,
+  "sim_params": {
+    "batches": 180,
+    "particles": 1000000,
+    "inactive": 100,
+    "source_mode": "uniform",
+    "execution_workers": 1,
+    "openmc_threads": 64,
+    "openmc_seed_base": 1600000,
+    "dedupe_candidates": true,
+    "record_tally_std": true,
+    "protocol_version": "1.6"
+  }
+}

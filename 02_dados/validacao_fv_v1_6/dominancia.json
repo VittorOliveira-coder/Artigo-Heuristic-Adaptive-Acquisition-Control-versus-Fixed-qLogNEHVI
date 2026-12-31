@@ -1,0 +1,22 @@
+{
+  "FV1": {
+    "nao_dominado_producao": true,
+    "nao_dominado_com_recalculo": true,
+    "dominado_por": []
+  },
+  "FV2": {
+    "nao_dominado_producao": true,
+    "nao_dominado_com_recalculo": true,
+    "dominado_por": []
+  },
+  "FV3": {
+    "nao_dominado_producao": true,
+    "nao_dominado_com_recalculo": true,
+    "dominado_por": []
+  },
+  "FV4": {
+    "nao_dominado_producao": true,
+    "nao_dominado_com_recalculo": true,
+    "dominado_por": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "fv": "FV4",
+  "rep": 2,
+  "seed": 7104002,
+  "batches": 300,
+  "inactive": 100,
+  "particles": 1000000,
+  "source": "uniform",
+  "threads": 68,
+  "openmc_version": "0.15.3",
+  "cross_sections": "<HOME>/endfb-vii.1-hdf5/cross_sections.xml",
+  "src": [
+    "baseline",
+    48,
+    1
+  ],
+  "t": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "m": [
+    4,
+    0,
+    5,
+    3,
+    3,
+    3
+  ]
+}

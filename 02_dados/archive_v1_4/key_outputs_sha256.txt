@@ -1,0 +1,3 @@
+86ad576e0b1b0645160921c09442064b474f63b89301568525ac79691b0630c6  <RUN_ROOT>/02_dados/resultados_mobo/openmc_results_ready.csv
+c6991f69abea8a881f5cd01a5d38cdf334bdb963a9171cd72eadfe6570882be9  <RUN_ROOT>/02_dados/resultados_mobo/analysis/article_01_confirmatory/inference.json
+945cd7ae2956ed44dc697045f747c3030a2ef931bd17e847931bf752a0d53bdd  <RUN_ROOT>/02_dados/resultados_mobo/final_validation/openmc_reruns/openmc_results_complete.csv

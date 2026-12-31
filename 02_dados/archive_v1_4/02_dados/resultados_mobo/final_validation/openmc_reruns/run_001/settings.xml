@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<settings>
+  <run_mode>eigenvalue</run_mode>
+  <particles>1000000</particles>
+  <batches>1000</batches>
+  <inactive>200</inactive>
+  <photon_transport>true</photon_transport>
+  <seed>2026092801</seed>
+</settings>

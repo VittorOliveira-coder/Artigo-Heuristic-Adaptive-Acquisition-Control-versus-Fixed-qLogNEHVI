@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<materials>
+  <material id="1" name="Core" depletable="true">
+    <density value="4.5" units="g/cm3"/>
+    <nuclide name="U235" ao="0.01995"/>
+    <nuclide name="U238" ao="0.08005"/>
+    <nuclide name="B10" ao="0.00337444921875"/>
+    <nuclide name="B11" ao="0.013582582031250002"/>
+    <nuclide name="C0" ao="0.88304296875"/>
+  </material>
+  <material id="2" name="BeO">
+    <density value="1.778" units="g/cm3"/>
+    <nuclide name="Be9" ao="1.0"/>
+  </material>
+  <material id="3" name="Zircaloy">
+    <density value="6.489" units="g/cm3"/>
+    <nuclide name="Zr90" ao="0.49692"/>
+    <nuclide name="Zr91" ao="0.10957"/>
+    <nuclide name="Zr92" ao="0.16933"/>
+    <nuclide name="Zr94" ao="0.17533"/>
+    <nuclide name="Zr96" ao="0.02885"/>
+    <nuclide name="Cr50" ao="0.000417"/>
+    <nuclide name="Cr52" ao="0.00837"/>
+    <nuclide name="Cr53" ao="0.000967"/>
+    <nuclide name="Cr54" ao="0.000245"/>
+    <nuclide name="Fe54" ao="0.000565"/>
+    <nuclide name="Fe56" ao="0.00919"/>
+    <nuclide name="Fe57" ao="0.000216"/>
+    <nuclide name="Fe58" ao="2.93e-05"/>
+  </material>
+  <material id="4" name="Air">
+    <density value="0.0012" units="g/cm3"/>
+    <nuclide name="N14" ao="0.78"/>
+    <nuclide name="O16" ao="0.21"/>
+    <nuclide name="Ar40" ao="0.01"/>
+  </material>
+  <material id="5" name="Steel">
+    <density value="7.94" units="g/cm3"/>
+    <nuclide name="Fe56" ao="0.985"/>
+    <nuclide name="Cr52" ao="0.01"/>
+    <nuclide name="Ni58" ao="0.005"/>
+  </material>
+  <material id="6" name="WB4">
+    <density value="12.2" units="g/cm3"/>
+    <nuclide name="W182" ao="0.265"/>
+    <nuclide name="W183" ao="0.1431"/>
+    <nuclide name="W184" ao="0.3064"/>
+    <nuclide name="W186" ao="0.2843"/>
+    <nuclide name="W180" ao="0.0012"/>
+    <nuclide name="B10" ao="0.0379"/>
+    <nuclide name="B11" ao="0.1525"/>
+  </material>
+  <material id="8" name="B4C">
+    <density value="2.52" units="g/cm3"/>
+    <nuclide name="B10" ao="0.1558"/>
+    <nuclide name="B11" ao="0.6272"/>
+    <nuclide name="C0" ao="0.217"/>
+  </material>
+  <material id="9" name="UHMWPE">
+    <density value="0.94" units="g/cm3"/>
+    <nuclide name="C0" ao="0.857"/>
+    <nuclide name="H1" ao="0.143"/>
+  </material>
+  <material id="11" name="HDPE-BN-Gd2O3">
+    <density value="1.12" units="g/cm3"/>
+    <nuclide name="H1" ao="0.1144"/>
+    <nuclide name="C0" ao="0.6856"/>
+    <nuclide name="B10" ao="0.00868"/>
+    <nuclide name="B11" ao="0.03492"/>
+    <nuclide name="N14" ao="0.0564"/>
+    <nuclide name="Gd152" ao="0.0868"/>
+    <nuclide name="O16" ao="0.0132"/>
+  </material>
+</materials>

@@ -1,0 +1,19 @@
+{
+  "purpose": "Independent higher-fidelity validation of pooled engineering candidates; not a policy comparison.",
+  "source": "Unique designs from the pooled final Pareto fronts of baseline and heuristic adaptive policies, seeds 44-49.",
+  "coordinate_conversion": "pareto_front.csv stores normalized inputs; x values were unnormalized from [0,1] to [1,3] cm and material values converted from [0,1] to integer indices [0,5].",
+  "selection_rules_in_order": [
+    "balanced_compromise: minimum Euclidean distance to the pooled min-max-normalized utopia point",
+    "minimum_radial_dose: minimum pooled min-max-normalized radial dose",
+    "minimum_axial_dose: minimum pooled min-max-normalized axial dose",
+    "minimum_mass_volume: minimum Euclidean norm of pooled min-max-normalized mass and volume"
+  ],
+  "validation_settings": {
+    "batches": 1000,
+    "inactive": 200,
+    "particles": 1000000,
+    "threads": 68,
+    "target_relative_uncertainty_pct": 10.0
+  },
+  "candidate_count": 4
+}

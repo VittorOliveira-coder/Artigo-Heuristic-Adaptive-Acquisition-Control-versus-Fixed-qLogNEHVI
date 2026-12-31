@@ -1,0 +1,14 @@
+{
+  "strategy": "agent",
+  "seed": 48,
+  "n_iterations": 20,
+  "batch_size": 1,
+  "n_new_evaluations": 20,
+  "sim_params": {
+    "batches": 100,
+    "particles": 1000000,
+    "inactive": 20,
+    "execution_workers": 1,
+    "openmc_threads": 68
+  }
+}

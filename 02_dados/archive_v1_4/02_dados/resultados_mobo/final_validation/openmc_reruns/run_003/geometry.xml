@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<geometry>
+  <cell id="31" name="Detector_in_core" material="26" region="-183" universe="3"/>
+  <cell id="32" name="Detector_lateral" material="26" region="-184" universe="3"/>
+  <cell id="33" name="Detector_extremidade" material="26" region="-185" universe="3"/>
+  <cell id="34" material="23" region="-186 187 -188 183" universe="3"/>
+  <cell id="35" material="24" region="-189 190 -191 (186 | -187 | 188 | -183)" universe="3"/>
+  <cell id="36" material="25" region="-192 193 -194 (189 | -190 | 191 | (-186 187 -188 183)) (186 | -187 | 188 | -183)" universe="3"/>
+  <cell id="37" material="29" region="195 -196 197 -198 199 -200 (-201 | 202 | -203 | 204 | -205 | 206)" universe="3"/>
+  <cell id="38" material="33" region="207 -208 209 -210 211 -212 (-213 | 214 | -215 | 216 | -217 | 218)" universe="3"/>
+  <cell id="39" material="28" region="219 -220 221 -222 223 -224 (-225 | 226 | -227 | 228 | -229 | 230)" universe="3"/>
+  <cell id="40" material="33" region="231 -232 233 -234 235 -236 (-237 | 238 | -239 | 240 | -241 | 242)" universe="3"/>
+  <cell id="41" material="30" region="243 -244 245 -246 247 -248 (-249 | 250 | -251 | 252 | -253 | 254)" universe="3"/>
+  <cell id="42" material="30" region="255 -256 257 -258 259 -260 (-261 | 262 | -263 | 264 | -265 | 266)" universe="3"/>
+  <cell id="43" material="26" region="267 -268 269 -270 271 -272 (186 | -187 | 188 | -183) (189 | -190 | 191 | (-186 187 -188 183)) (192 | -193 | 194 | (-189 190 -191 (186 | -187 | 188 | -183)) | (-186 187 -188 183)) (-195 | 196 | -197 | 198 | -199 | 200 | (201 -202 203 -204 205 -206)) (-207 | 208 | -209 | 210 | -211 | 212 | (213 -214 215 -216 217 -218)) (-219 | 220 | -221 | 222 | -223 | 224 | (225 -226 227 -228 229 -230)) (-231 | 232 | -233 | 234 | -235 | 236 | (237 -238 239 -240 241 -242)) (-243 | 244 | -245 | 246 | -247 | 248 | (249 -250 251 -252 253 -254)) (-255 | 256 | -257 | 258 | -259 | 260 | (261 -262 263 -264 265 -266)) 184 185 183" universe="3"/>
+  <cell id="44" material="26" region="-273 (-267 | 268 | -269 | 270 | -271 | 272 | (-186 187 -188 183) | (-189 190 -191 (186 | -187 | 188 | -183)) | (-192 193 -194 (189 | -190 | 191 | (-186 187 -188 183)) (186 | -187 | 188 | -183)) | (195 -196 197 -198 199 -200 (-201 | 202 | -203 | 204 | -205 | 206)) | (207 -208 209 -210 211 -212 (-213 | 214 | -215 | 216 | -217 | 218)) | (219 -220 221 -222 223 -224 (-225 | 226 | -227 | 228 | -229 | 230)) | (231 -232 233 -234 235 -236 (-237 | 238 | -239 | 240 | -241 | 242)) | (243 -244 245 -246 247 -248 (-249 | 250 | -251 | 252 | -253 | 254)) | (255 -256 257 -258 259 -260 (-261 | 262 | -263 | 264 | -265 | 266)) | -184 | -185 | -183) (186 | -187 | 188 | -183) (189 | -190 | 191 | (-186 187 -188 183)) (192 | -193 | 194 | (-189 190 -191 (186 | -187 | 188 | -183)) | (-186 187 -188 183)) (-195 | 196 | -197 | 198 | -199 | 200 | (201 -202 203 -204 205 -206)) (-207 | 208 | -209 | 210 | -211 | 212 | (213 -214 215 -216 217 -218)) (-219 | 220 | -221 | 222 | -223 | 224 | (225 -226 227 -228 229 -230)) (-231 | 232 | -233 | 234 | -235 | 236 | (237 -238 239 -240 241 -242)) (-243 | 244 | -245 | 246 | -247 | 248 | (249 -250 251 -252 253 -254)) (-255 | 256 | -257 | 258 | -259 | 260 | (261 -262 263 -264 265 -266)) 184 185 183" universe="3"/>
+  <cell id="45" material="void" region="273" universe="3"/>
+  <surface id="183" type="sphere" coeffs="195 0 0 10.0"/>
+  <surface id="184" type="sphere" coeffs="195 217 -19.5 22.9"/>
+  <surface id="185" type="sphere" coeffs="701.5 0 -19.5 22.9"/>
+  <surface id="186" type="x-cylinder" coeffs="0.0 0.0 80.0"/>
+  <surface id="187" type="x-plane" coeffs="0"/>
+  <surface id="188" type="x-plane" coeffs="390"/>
+  <surface id="189" type="x-cylinder" coeffs="0.0 0.0 100.0"/>
+  <surface id="190" type="x-plane" coeffs="0"/>
+  <surface id="191" type="x-plane" coeffs="390"/>
+  <surface id="192" type="x-cylinder" coeffs="0.0 0.0 105.0"/>
+  <surface id="193" type="x-plane" coeffs="0"/>
+  <surface id="194" type="x-plane" coeffs="390"/>
+  <surface id="195" type="x-plane" coeffs="-603.9141472969204"/>
+  <surface id="196" type="x-plane" coeffs="603.9141472969204"/>
+  <surface id="197" type="y-plane" coeffs="-119.41414729692042"/>
+  <surface id="198" type="y-plane" coeffs="119.41414729692042"/>
+  <surface id="199" type="z-plane" coeffs="-121.91414729692042"/>
+  <surface id="200" type="z-plane" coeffs="121.91414729692042"/>
+  <surface id="201" type="x-plane" coeffs="-601.5"/>
+  <surface id="202" type="x-plane" coeffs="601.5"/>
+  <surface id="203" type="y-plane" coeffs="-117.0"/>
+  <surface id="204" type="y-plane" coeffs="117.0"/>
+  <surface id="205" type="z-plane" coeffs="-119.5"/>
+  <surface id="206" type="z-plane" coeffs="119.5"/>
+  <surface id="207" type="x-plane" coeffs="-605.4079019743949"/>
+  <surface id="208" type="x-plane" coeffs="605.4079019743949"/>
+  <surface id="209" type="y-plane" coeffs="-120.90790197439492"/>
+  <surface id="210" type="y-plane" coeffs="120.90790197439492"/>
+  <surface id="211" type="z-plane" coeffs="-123.40790197439492"/>
+  <surface id="212" type="z-plane" coeffs="123.40790197439492"/>
+  <surface id="213" type="x-plane" coeffs="-603.9141472969204"/>
+  <surface id="214" type="x-plane" coeffs="603.9141472969204"/>
+  <surface id="215" type="y-plane" coeffs="-119.41414729692042"/>
+  <surface id="216" type="y-plane" coeffs="119.41414729692042"/>
+  <surface id="217" type="z-plane" coeffs="-121.91414729692042"/>
+  <surface id="218" type="z-plane" coeffs="121.91414729692042"/>
+  <surface id="219" type="x-plane" coeffs="-607.7472814563662"/>
+  <surface id="220" type="x-plane" coeffs="607.7472814563662"/>
+  <surface id="221" type="y-plane" coeffs="-123.24728145636618"/>
+  <surface id="222" type="y-plane" coeffs="123.24728145636618"/>
+  <surface id="223" type="z-plane" coeffs="-125.74728145636618"/>
+  <surface id="224" type="z-plane" coeffs="125.74728145636618"/>
+  <surface id="225" type="x-plane" coeffs="-605.4079019743949"/>
+  <surface id="226" type="x-plane" coeffs="605.4079019743949"/>
+  <surface id="227" type="y-plane" coeffs="-120.90790197439492"/>
+  <surface id="228" type="y-plane" coeffs="120.90790197439492"/>
+  <surface id="229" type="z-plane" coeffs="-123.40790197439492"/>
+  <surface id="230" type="z-plane" coeffs="123.40790197439492"/>
+  <surface id="231" type="x-plane" coeffs="-610.393924055621"/>
+  <surface id="232" type="x-plane" coeffs="610.393924055621"/>
+  <surface id="233" type="y-plane" coeffs="-125.89392405562103"/>
+  <surface id="234" type="y-plane" coeffs="125.89392405562103"/>
+  <surface id="235" type="z-plane" coeffs="-128.39392405562103"/>
+  <surface id="236" type="z-plane" coeffs="128.39392405562103"/>
+  <surface id="237" type="x-plane" coeffs="-607.7472814563662"/>
+  <surface id="238" type="x-plane" coeffs="607.7472814563662"/>
+  <surface id="239" type="y-plane" coeffs="-123.24728145636618"/>
+  <surface id="240" type="y-plane" coeffs="123.24728145636618"/>
+  <surface id="241" type="z-plane" coeffs="-125.74728145636618"/>
+  <surface id="242" type="z-plane" coeffs="125.74728145636618"/>
+  <surface id="243" type="x-plane" coeffs="-613.0553763154894"/>
+  <surface id="244" type="x-plane" coeffs="613.0553763154894"/>
+  <surface id="245" type="y-plane" coeffs="-128.5553763154894"/>
+  <surface id="246" type="y-plane" coeffs="128.5553763154894"/>
+  <surface id="247" type="z-plane" coeffs="-131.0553763154894"/>
+  <surface id="248" type="z-plane" coeffs="131.0553763154894"/>
+  <surface id="249" type="x-plane" coeffs="-610.393924055621"/>
+  <surface id="250" type="x-plane" coeffs="610.393924055621"/>
+  <surface id="251" type="y-plane" coeffs="-125.89392405562103"/>
+  <surface id="252" type="y-plane" coeffs="125.89392405562103"/>
+  <surface id="253" type="z-plane" coeffs="-128.39392405562103"/>
+  <surface id="254" type="z-plane" coeffs="128.39392405562103"/>
+  <surface id="255" type="x-plane" coeffs="-615.2439063563943"/>
+  <surface id="256" type="x-plane" coeffs="615.2439063563943"/>
+  <surface id="257" type="y-plane" coeffs="-130.7439063563943"/>
+  <surface id="258" type="y-plane" coeffs="130.7439063563943"/>
+  <surface id="259" type="z-plane" coeffs="-133.2439063563943"/>
+  <surface id="260" type="z-plane" coeffs="133.2439063563943"/>
+  <surface id="261" type="x-plane" coeffs="-613.0553763154894"/>
+  <surface id="262" type="x-plane" coeffs="613.0553763154894"/>
+  <surface id="263" type="y-plane" coeffs="-128.5553763154894"/>
+  <surface id="264" type="y-plane" coeffs="128.5553763154894"/>
+  <surface id="265" type="z-plane" coeffs="-131.0553763154894"/>
+  <surface id="266" type="z-plane" coeffs="131.0553763154894"/>
+  <surface id="267" type="x-plane" coeffs="-601.5"/>
+  <surface id="268" type="x-plane" coeffs="601.5"/>
+  <surface id="269" type="y-plane" coeffs="-117.0"/>
+  <surface id="270" type="y-plane" coeffs="117.0"/>
+  <surface id="271" type="z-plane" coeffs="-119.5"/>
+  <surface id="272" type="z-plane" coeffs="119.5"/>
+  <surface id="273" type="sphere" boundary="vacuum" coeffs="0.0 0.0 0.0 2000.0"/>
+</geometry>

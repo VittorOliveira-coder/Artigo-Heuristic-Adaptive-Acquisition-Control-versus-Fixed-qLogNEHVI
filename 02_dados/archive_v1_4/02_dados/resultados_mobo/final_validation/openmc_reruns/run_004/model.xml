@@ -1,0 +1,313 @@
+<?xml version='1.0' encoding='utf-8'?>
+<model>
+  <materials>
+    <material id="34" name="Core" depletable="true">
+      <density value="4.5" units="g/cm3"/>
+      <nuclide name="U235" ao="0.01995"/>
+      <nuclide name="U238" ao="0.08005"/>
+      <nuclide name="B10" ao="0.00337444921875"/>
+      <nuclide name="B11" ao="0.013582582031250002"/>
+      <nuclide name="C0" ao="0.88304296875"/>
+    </material>
+    <material id="35" name="BeO">
+      <density value="1.778" units="g/cm3"/>
+      <nuclide name="Be9" ao="1.0"/>
+    </material>
+    <material id="36" name="Zircaloy">
+      <density value="6.489" units="g/cm3"/>
+      <nuclide name="Zr90" ao="0.49692"/>
+      <nuclide name="Zr91" ao="0.10957"/>
+      <nuclide name="Zr92" ao="0.16933"/>
+      <nuclide name="Zr94" ao="0.17533"/>
+      <nuclide name="Zr96" ao="0.02885"/>
+      <nuclide name="Cr50" ao="0.000417"/>
+      <nuclide name="Cr52" ao="0.00837"/>
+      <nuclide name="Cr53" ao="0.000967"/>
+      <nuclide name="Cr54" ao="0.000245"/>
+      <nuclide name="Fe54" ao="0.000565"/>
+      <nuclide name="Fe56" ao="0.00919"/>
+      <nuclide name="Fe57" ao="0.000216"/>
+      <nuclide name="Fe58" ao="2.93e-05"/>
+    </material>
+    <material id="37" name="Air">
+      <density value="0.0012" units="g/cm3"/>
+      <nuclide name="N14" ao="0.78"/>
+      <nuclide name="O16" ao="0.21"/>
+      <nuclide name="Ar40" ao="0.01"/>
+    </material>
+    <material id="38" name="Steel">
+      <density value="7.94" units="g/cm3"/>
+      <nuclide name="Fe56" ao="0.985"/>
+      <nuclide name="Cr52" ao="0.01"/>
+      <nuclide name="Ni58" ao="0.005"/>
+    </material>
+    <material id="43" name="SiC">
+      <density value="3.21" units="g/cm3"/>
+      <nuclide name="Si28" ao="0.7005"/>
+      <nuclide name="C0" ao="0.2995"/>
+    </material>
+    <material id="44" name="HDPE-BN-Gd2O3">
+      <density value="1.12" units="g/cm3"/>
+      <nuclide name="H1" ao="0.1144"/>
+      <nuclide name="C0" ao="0.6856"/>
+      <nuclide name="B10" ao="0.00868"/>
+      <nuclide name="B11" ao="0.03492"/>
+      <nuclide name="N14" ao="0.0564"/>
+      <nuclide name="Gd152" ao="0.0868"/>
+      <nuclide name="O16" ao="0.0132"/>
+    </material>
+  </materials>
+  <geometry>
+    <cell id="46" name="Detector_in_core" material="37" region="-274" universe="4"/>
+    <cell id="47" name="Detector_lateral" material="37" region="-275" universe="4"/>
+    <cell id="48" name="Detector_extremidade" material="37" region="-276" universe="4"/>
+    <cell id="49" material="34" region="-277 278 -279 274" universe="4"/>
+    <cell id="50" material="35" region="-280 281 -282 (277 | -278 | 279 | -274)" universe="4"/>
+    <cell id="51" material="36" region="-283 284 -285 (280 | -281 | 282 | (-277 278 -279 274)) (277 | -278 | 279 | -274)" universe="4"/>
+    <cell id="52" material="43" region="286 -287 288 -289 290 -291 (-292 | 293 | -294 | 295 | -296 | 297)" universe="4"/>
+    <cell id="53" material="44" region="298 -299 300 -301 302 -303 (-304 | 305 | -306 | 307 | -308 | 309)" universe="4"/>
+    <cell id="54" material="44" region="310 -311 312 -313 314 -315 (-316 | 317 | -318 | 319 | -320 | 321)" universe="4"/>
+    <cell id="55" material="44" region="322 -323 324 -325 326 -327 (-328 | 329 | -330 | 331 | -332 | 333)" universe="4"/>
+    <cell id="56" material="44" region="334 -335 336 -337 338 -339 (-340 | 341 | -342 | 343 | -344 | 345)" universe="4"/>
+    <cell id="57" material="44" region="346 -347 348 -349 350 -351 (-352 | 353 | -354 | 355 | -356 | 357)" universe="4"/>
+    <cell id="58" material="37" region="358 -359 360 -361 362 -363 (277 | -278 | 279 | -274) (280 | -281 | 282 | (-277 278 -279 274)) (283 | -284 | 285 | (-280 281 -282 (277 | -278 | 279 | -274)) | (-277 278 -279 274)) (-286 | 287 | -288 | 289 | -290 | 291 | (292 -293 294 -295 296 -297)) (-298 | 299 | -300 | 301 | -302 | 303 | (304 -305 306 -307 308 -309)) (-310 | 311 | -312 | 313 | -314 | 315 | (316 -317 318 -319 320 -321)) (-322 | 323 | -324 | 325 | -326 | 327 | (328 -329 330 -331 332 -333)) (-334 | 335 | -336 | 337 | -338 | 339 | (340 -341 342 -343 344 -345)) (-346 | 347 | -348 | 349 | -350 | 351 | (352 -353 354 -355 356 -357)) 275 276 274" universe="4"/>
+    <cell id="59" material="37" region="-364 (-358 | 359 | -360 | 361 | -362 | 363 | (-277 278 -279 274) | (-280 281 -282 (277 | -278 | 279 | -274)) | (-283 284 -285 (280 | -281 | 282 | (-277 278 -279 274)) (277 | -278 | 279 | -274)) | (286 -287 288 -289 290 -291 (-292 | 293 | -294 | 295 | -296 | 297)) | (298 -299 300 -301 302 -303 (-304 | 305 | -306 | 307 | -308 | 309)) | (310 -311 312 -313 314 -315 (-316 | 317 | -318 | 319 | -320 | 321)) | (322 -323 324 -325 326 -327 (-328 | 329 | -330 | 331 | -332 | 333)) | (334 -335 336 -337 338 -339 (-340 | 341 | -342 | 343 | -344 | 345)) | (346 -347 348 -349 350 -351 (-352 | 353 | -354 | 355 | -356 | 357)) | -275 | -276 | -274) (277 | -278 | 279 | -274) (280 | -281 | 282 | (-277 278 -279 274)) (283 | -284 | 285 | (-280 281 -282 (277 | -278 | 279 | -274)) | (-277 278 -279 274)) (-286 | 287 | -288 | 289 | -290 | 291 | (292 -293 294 -295 296 -297)) (-298 | 299 | -300 | 301 | -302 | 303 | (304 -305 306 -307 308 -309)) (-310 | 311 | -312 | 313 | -314 | 315 | (316 -317 318 -319 320 -321)) (-322 | 323 | -324 | 325 | -326 | 327 | (328 -329 330 -331 332 -333)) (-334 | 335 | -336 | 337 | -338 | 339 | (340 -341 342 -343 344 -345)) (-346 | 347 | -348 | 349 | -350 | 351 | (352 -353 354 -355 356 -357)) 275 276 274" universe="4"/>
+    <cell id="60" material="void" region="364" universe="4"/>
+    <surface id="274" type="sphere" coeffs="195 0 0 10.0"/>
+    <surface id="275" type="sphere" coeffs="195 217 -19.5 22.9"/>
+    <surface id="276" type="sphere" coeffs="701.5 0 -19.5 22.9"/>
+    <surface id="277" type="x-cylinder" coeffs="0.0 0.0 80.0"/>
+    <surface id="278" type="x-plane" coeffs="0"/>
+    <surface id="279" type="x-plane" coeffs="390"/>
+    <surface id="280" type="x-cylinder" coeffs="0.0 0.0 100.0"/>
+    <surface id="281" type="x-plane" coeffs="0"/>
+    <surface id="282" type="x-plane" coeffs="390"/>
+    <surface id="283" type="x-cylinder" coeffs="0.0 0.0 105.0"/>
+    <surface id="284" type="x-plane" coeffs="0"/>
+    <surface id="285" type="x-plane" coeffs="390"/>
+    <surface id="286" type="x-plane" coeffs="-602.5"/>
+    <surface id="287" type="x-plane" coeffs="602.5"/>
+    <surface id="288" type="y-plane" coeffs="-118.0"/>
+    <surface id="289" type="y-plane" coeffs="118.0"/>
+    <surface id="290" type="z-plane" coeffs="-120.5"/>
+    <surface id="291" type="z-plane" coeffs="120.5"/>
+    <surface id="292" type="x-plane" coeffs="-601.5"/>
+    <surface id="293" type="x-plane" coeffs="601.5"/>
+    <surface id="294" type="y-plane" coeffs="-117.0"/>
+    <surface id="295" type="y-plane" coeffs="117.0"/>
+    <surface id="296" type="z-plane" coeffs="-119.5"/>
+    <surface id="297" type="z-plane" coeffs="119.5"/>
+    <surface id="298" type="x-plane" coeffs="-603.5"/>
+    <surface id="299" type="x-plane" coeffs="603.5"/>
+    <surface id="300" type="y-plane" coeffs="-119.0"/>
+    <surface id="301" type="y-plane" coeffs="119.0"/>
+    <surface id="302" type="z-plane" coeffs="-121.5"/>
+    <surface id="303" type="z-plane" coeffs="121.5"/>
+    <surface id="304" type="x-plane" coeffs="-602.5"/>
+    <surface id="305" type="x-plane" coeffs="602.5"/>
+    <surface id="306" type="y-plane" coeffs="-118.0"/>
+    <surface id="307" type="y-plane" coeffs="118.0"/>
+    <surface id="308" type="z-plane" coeffs="-120.5"/>
+    <surface id="309" type="z-plane" coeffs="120.5"/>
+    <surface id="310" type="x-plane" coeffs="-604.5"/>
+    <surface id="311" type="x-plane" coeffs="604.5"/>
+    <surface id="312" type="y-plane" coeffs="-120.0"/>
+    <surface id="313" type="y-plane" coeffs="120.0"/>
+    <surface id="314" type="z-plane" coeffs="-122.5"/>
+    <surface id="315" type="z-plane" coeffs="122.5"/>
+    <surface id="316" type="x-plane" coeffs="-603.5"/>
+    <surface id="317" type="x-plane" coeffs="603.5"/>
+    <surface id="318" type="y-plane" coeffs="-119.0"/>
+    <surface id="319" type="y-plane" coeffs="119.0"/>
+    <surface id="320" type="z-plane" coeffs="-121.5"/>
+    <surface id="321" type="z-plane" coeffs="121.5"/>
+    <surface id="322" type="x-plane" coeffs="-605.7551284213048"/>
+    <surface id="323" type="x-plane" coeffs="605.7551284213048"/>
+    <surface id="324" type="y-plane" coeffs="-121.25512842130479"/>
+    <surface id="325" type="y-plane" coeffs="121.25512842130479"/>
+    <surface id="326" type="z-plane" coeffs="-123.75512842130479"/>
+    <surface id="327" type="z-plane" coeffs="123.75512842130479"/>
+    <surface id="328" type="x-plane" coeffs="-604.5"/>
+    <surface id="329" type="x-plane" coeffs="604.5"/>
+    <surface id="330" type="y-plane" coeffs="-120.0"/>
+    <surface id="331" type="y-plane" coeffs="120.0"/>
+    <surface id="332" type="z-plane" coeffs="-122.5"/>
+    <surface id="333" type="z-plane" coeffs="122.5"/>
+    <surface id="334" type="x-plane" coeffs="-606.9740384444332"/>
+    <surface id="335" type="x-plane" coeffs="606.9740384444332"/>
+    <surface id="336" type="y-plane" coeffs="-122.47403844443312"/>
+    <surface id="337" type="y-plane" coeffs="122.47403844443312"/>
+    <surface id="338" type="z-plane" coeffs="-124.97403844443312"/>
+    <surface id="339" type="z-plane" coeffs="124.97403844443312"/>
+    <surface id="340" type="x-plane" coeffs="-605.7551284213048"/>
+    <surface id="341" type="x-plane" coeffs="605.7551284213048"/>
+    <surface id="342" type="y-plane" coeffs="-121.25512842130479"/>
+    <surface id="343" type="y-plane" coeffs="121.25512842130479"/>
+    <surface id="344" type="z-plane" coeffs="-123.75512842130479"/>
+    <surface id="345" type="z-plane" coeffs="123.75512842130479"/>
+    <surface id="346" type="x-plane" coeffs="-607.9760075800059"/>
+    <surface id="347" type="x-plane" coeffs="607.9760075800059"/>
+    <surface id="348" type="y-plane" coeffs="-123.47600758000584"/>
+    <surface id="349" type="y-plane" coeffs="123.47600758000584"/>
+    <surface id="350" type="z-plane" coeffs="-125.97600758000584"/>
+    <surface id="351" type="z-plane" coeffs="125.97600758000584"/>
+    <surface id="352" type="x-plane" coeffs="-606.9740384444332"/>
+    <surface id="353" type="x-plane" coeffs="606.9740384444332"/>
+    <surface id="354" type="y-plane" coeffs="-122.47403844443312"/>
+    <surface id="355" type="y-plane" coeffs="122.47403844443312"/>
+    <surface id="356" type="z-plane" coeffs="-124.97403844443312"/>
+    <surface id="357" type="z-plane" coeffs="124.97403844443312"/>
+    <surface id="358" type="x-plane" coeffs="-601.5"/>
+    <surface id="359" type="x-plane" coeffs="601.5"/>
+    <surface id="360" type="y-plane" coeffs="-117.0"/>
+    <surface id="361" type="y-plane" coeffs="117.0"/>
+    <surface id="362" type="z-plane" coeffs="-119.5"/>
+    <surface id="363" type="z-plane" coeffs="119.5"/>
+    <surface id="364" type="sphere" boundary="vacuum" coeffs="0.0 0.0 0.0 2000.0"/>
+  </geometry>
+  <settings>
+    <run_mode>eigenvalue</run_mode>
+    <particles>1000000</particles>
+    <batches>1000</batches>
+    <inactive>200</inactive>
+    <photon_transport>true</photon_transport>
+    <seed>2026092804</seed>
+  </settings>
+  <tallies>
+    <mesh id="16">
+      <dimension>10 10 10</dimension>
+      <lower_left>175 204.5 -44.5</lower_left>
+      <upper_right>215 229.5 5.5</upper_right>
+    </mesh>
+    <mesh id="17">
+      <dimension>10 10 10</dimension>
+      <lower_left>689.0 -20 -44.5</lower_left>
+      <upper_right>714.0 20 5.5</upper_right>
+    </mesh>
+    <mesh id="19">
+      <dimension>10 10 10</dimension>
+      <lower_left>395 10 -15</lower_left>
+      <upper_right>405 40 15</upper_right>
+    </mesh>
+    <mesh id="20">
+      <dimension>10 10 10</dimension>
+      <lower_left>495 10 -15</lower_left>
+      <upper_right>505 40 15</upper_right>
+    </mesh>
+    <mesh id="18">
+      <dimension>10 10 10</dimension>
+      <lower_left>530 -100 -100</lower_left>
+      <upper_right>570 100 100</upper_right>
+    </mesh>
+    <filter id="66" type="cell">
+      <bins>47</bins>
+    </filter>
+    <filter id="64" type="energyfunction">
+      <energy>0.001 0.01 0.024999999999999998 0.09999999999999999 0.19999999999999998 0.5 1.0 2.0 5.0 10.0 20.0 50.0 100.0 200.0 500.0 1000.0 2000.0 5000.0 10000.0 20000.0 30000.0 50000.0 70000.0 100000.0 150000.0 200000.0 300000.0 500000.0 700000.0 900000.0 1000000.0 1200000.0 1500000.0 2000000.0 3000000.0 4000000.0 5000000.0 6000000.0 7000000.0 8000000.0 9000000.0 10000000.0 12000000.0 14000000.0 15000000.0 16000000.0 18000000.0 20000000.0 21000000.0 30000000.0 50000000.0 75000000.0 100000000.0 130000000.0 150000000.0 180000000.0 200000000.0 300000000.0 400000000.0 500000000.0 600000000.0 700000000.0 800000000.0 900000000.0 1000000000.0 2000000000.0 5000000000.0 10000000000.0</energy>
+      <y>3.09 3.55 4.0 5.2 5.87 6.59 7.03 7.39 7.71 7.82 7.84 7.82 7.79 7.73 7.54 7.54 7.61 7.97 9.11 12.2 15.7 23.0 30.6 41.9 60.6 78.8 114.0 177.0 232.0 279.0 301.0 330.0 365.0 407.0 458.0 483.0 494.0 498.0 499.0 499.0 500.0 500.0 499.0 495.0 493.0 490.0 484.0 477.0 474.0 453.0 433.0 420.0 402.0 382.0 373.0 363.0 359.0 363.0 389.0 422.0 457.0 486.0 508.0 524.0 537.0 612.0 716.0 933.0</y>
+      <interpolation>linear-linear</interpolation>
+    </filter>
+    <filter id="65" type="energyfunction">
+      <energy>10000.0 15000.0 20000.0 30000.0 40000.0 50000.0 60000.0 70000.0 80000.0 100000.0 150000.0 200000.0 300000.0 400000.0 500000.0 511000.0 600000.0 662000.0 800000.0 1000000.0 1117000.0 1330000.0 1500000.0 2000000.0 3000000.0 4000000.0 5000000.0 6000000.0 6129000.0 8000000.0 10000000.0 15000000.0 20000000.0 30000000.0 40000000.0 50000000.0 60000000.0 80000000.0 100000000.0 150000000.0 200000000.0 300000000.0 400000000.0 500000000.0 600000000.0 800000000.0 1000000000.0 1500000000.0 2000000000.0 3000000000.0 4000000000.0 5000000000.0 6000000000.0 8000000000.0 10000000000.0</energy>
+      <y>0.0685 0.156 0.225 0.312 0.35 0.369 0.389 0.411 0.443 0.518 0.747 1.0 1.51 2.0 2.47 2.52 2.91 3.17 3.73 4.49 4.9 5.6 6.12 7.48 9.75 11.7 13.4 15.0 15.1 17.8 20.5 26.1 30.8 37.9 43.2 47.1 50.1 54.5 57.8 63.2 67.2 72.3 75.4 77.4 78.7 80.4 81.6 83.7 85.0 86.6 87.8 88.6 89.1 89.9 90.4</y>
+      <interpolation>linear-linear</interpolation>
+    </filter>
+    <filter id="68" type="cell">
+      <bins>48</bins>
+    </filter>
+    <filter id="72" type="mesh">
+      <bins>16</bins>
+    </filter>
+    <filter id="73" type="mesh">
+      <bins>17</bins>
+    </filter>
+    <filter id="78" type="cell">
+      <bins>46</bins>
+    </filter>
+    <filter id="80" type="mesh">
+      <bins>19</bins>
+    </filter>
+    <filter id="82" type="mesh">
+      <bins>20</bins>
+    </filter>
+    <filter id="84" type="mesh">
+      <bins>18</bins>
+    </filter>
+    <tally id="58" name="dose_lateral_n">
+      <filters>66 64</filters>
+      <scores>flux</scores>
+    </tally>
+    <tally id="59" name="dose_lateral_p">
+      <filters>66 65</filters>
+      <scores>flux</scores>
+    </tally>
+    <tally id="60" name="dose_extremidade_n">
+      <filters>68 64</filters>
+      <scores>flux</scores>
+    </tally>
+    <tally id="61" name="dose_extremidade_p">
+      <filters>68 65</filters>
+      <scores>flux</scores>
+    </tally>
+    <tally id="62" name="flux_lateral_debug">
+      <filters>66</filters>
+      <scores>flux</scores>
+    </tally>
+    <tally id="63" name="flux_extremidade_debug">
+      <filters>68</filters>
+      <scores>flux</scores>
+    </tally>
+    <tally id="64" name="mesh_lateral">
+      <filters>72</filters>
+      <scores>flux</scores>
+    </tally>
+    <tally id="65" name="mesh_extremidade">
+      <filters>73</filters>
+      <scores>flux</scores>
+    </tally>
+    <tally id="66" name="dose_mesh_lateral">
+      <filters>72 64</filters>
+      <scores>flux</scores>
+    </tally>
+    <tally id="67" name="dose_mesh_extremidade">
+      <filters>73 64</filters>
+      <scores>flux</scores>
+    </tally>
+    <tally id="68" name="dose_mesh_lateral_photon">
+      <filters>72 65</filters>
+      <scores>flux</scores>
+    </tally>
+    <tally id="69" name="dose_mesh_extremidade_photon">
+      <filters>73 65</filters>
+      <scores>flux</scores>
+    </tally>
+    <tally id="70" name="flux_in_core">
+      <filters>78</filters>
+      <scores>flux</scores>
+    </tally>
+    <tally id="71" name="flux_in_core_photon">
+      <filters>78</filters>
+      <scores>flux</scores>
+    </tally>
+    <tally id="72" name="test_flux_400_neutron">
+      <filters>80</filters>
+      <scores>flux</scores>
+    </tally>
+    <tally id="73" name="test_flux_400_photon">
+      <filters>80</filters>
+      <scores>flux</scores>
+    </tally>
+    <tally id="74" name="test_flux_500_neutron">
+      <filters>82</filters>
+      <scores>flux</scores>
+    </tally>
+    <tally id="75" name="test_flux_500_photon">
+      <filters>82</filters>
+      <scores>flux</scores>
+    </tally>
+    <tally id="76" name="mesh_diagnostico">
+      <filters>84</filters>
+      <scores>flux</scores>
+    </tally>
+  </tallies>
+</model>
