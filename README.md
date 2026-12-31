@@ -1,6 +1,6 @@
 # Heuristic adaptive acquisition control vs fixed qLogNEHVI: reproducibility package
 
-Code and data for the article "Heuristic Adaptive Acquisition Control versus Fixed qLogNEHVI: A Paired Evaluation in Monte Carlo Microreactor Shielding Optimization" (V. G. R. de Oliveira, J. V. Mendes da Silva, W. Vallory Nunes, P. C. R. Silveira), manuscript version v1.12, submitted to Annals of Nuclear Energy.
+Code and data for the article "Heuristic Adaptive Acquisition Control versus Fixed qLogNEHVI: A Paired Evaluation in Monte Carlo Microreactor Shielding Optimization" (V. G. R. de Oliveira, J. V. Mendes da Silva, W. Vallory Nunes, P. C. R. Silveira), manuscript version v1.12, prepared for submission to Annals of Nuclear Energy.
 
 DOI of this archived version: https://doi.org/10.5281/zenodo.25819568
 
@@ -24,6 +24,7 @@ Repository: https://github.com/VittorOliveira-coder/Artigo-Heuristic-Adaptive-Ac
 | `02_dados/validacao_fv_v1_6/` | Recalculation of FV1–FV4: per-run tallies, entropy by batch, model.xml, summary table |
 | `02_dados/archive_v1_4/` | Archived campaign (protocol v1.4), kept unchanged as audit evidence (Supplementary Section S2) |
 | `environment/conda_openmc-q1.yml` | Conda environment used in production |
+| `LICENSE`, `LICENSE-DATA` | MIT (code) and CC BY 4.0 (data) |
 
 ## Software versions
 
@@ -74,7 +75,10 @@ Each transport calculation has its own OpenMC seed, so the thread count changes 
 
 ## License
 
-[LICENSE TBD: to be chosen by the authors]
+- Code (`01_codigo/`, `environment/` and the scripts under `02_dados/archive_v1_4/01_codigo/`): MIT License, see `LICENSE`.
+- Data, logs and figures (everything else under `02_dados/`): Creative Commons Attribution 4.0 International (CC BY 4.0), see `LICENSE-DATA`. Reuse is permitted with citation of the article and of this archived version.
+
+The ENDF/B-VII.1 nuclear data library is not part of this package and keeps its own terms.
 
 ## Citation
 

@@ -4,6 +4,9 @@ title: "Reproducibility package: Heuristic Adaptive Acquisition Control versus F
 version: "v1.12"
 date-released: "2026-12-31"
 doi: "10.5281/zenodo.25819568"
+license:
+  - MIT
+  - CC-BY-4.0
 repository-code: "https://github.com/VittorOliveira-coder/Artigo-Heuristic-Adaptive-Acquisition-Control-versus-Fixed-qLogNEHVI"
 authors:
   - family-names: "Ribeiro de Oliveira"
