@@ -1,0 +1,1 @@
+# Artigo-Heuristic-Adaptive-Acquisition-Control-versus-Fixed-qLogNEHVI
